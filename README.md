@@ -355,35 +355,4 @@ The notebook will perform:
 
 ---
 
-# 🖼 Project Demo
 
-<p align="center">
-  <img src="images/model_results.png" width="800">
-</p>
-
----
-
-# 👥 Team Members
-
-| Name | Student ID |
-|---|---|
-| Hagar Alsherbiny Atallah | 202301124 |
-| Yara Mahmoud | 202300177 |
-| Filopater Emad | 202301559 |
-| Omar Tamer Samir | 202300713 |
-
----
-
-# 🔮 Future Improvements
-
-- Deploy as a web application.
-- Add real-time student monitoring.
-- Use deep learning models.
-- Add explainable AI techniques (SHAP/LIME).
-- Develop an early warning system for at-risk students.
-
----
-
-# 📄 License
-
-This project is developed for educational and research purposes.
