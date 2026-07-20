@@ -326,32 +326,7 @@ Machine learning models can provide valuable insights for early academic interve
 
 ---
 
-# 📂 Repository Structure
 
-```text
-Smart-Student-Performance-Prediction-System
-
-│
-├── Smart_Student_Performance_Prediction.ipynb
-│
-├── Dataset
-│   └── Term_Project_Dataset_20K.csv
-│
-├── Results
-│   ├── Performance Metrics
-│   ├── Confusion Matrices
-│   └── Visualization Plots
-│
-├── Presentation
-│   └── Project Slides.pdf
-│
-├── Report
-│   └── Technical Report.pdf
-│
-└── README.md
-```
-
----
 
 # 🚀 How to Run
 
